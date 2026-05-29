@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Claude — AI Assistant by Anthropic</title>
+  <style>
+    :root {
+      --bg: #f7f5f2;
+      --card: #ffffff;
+      --accent: #cc785c;
+      --accent-dark: #a8553b;
+      --text: #1f1d1a;
+      --muted: #6b655c;
+      --border: #e6e1d8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff;
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.6rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.15rem; opacity: 0.95; max-width: 640px; margin: 0 auto; }
+    main {
+      max-width: 880px;
+      margin: -2rem auto 3rem;
+      padding: 0 1.5rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.04);
+    }
+    section h2 {
+      color: var(--accent-dark);
+      font-size: 1.45rem;
+      margin-bottom: 0.8rem;
+    }
+    section p { color: var(--muted); margin-bottom: 0.8rem; }
+    ul { list-style: none; }
+    li {
+      padding: 0.5rem 0 0.5rem 1.6rem;
+      position: relative;
+      color: var(--muted);
+    }
+    li::before {
+      content: "◆";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      font-size: 0.8rem;
+      top: 0.7rem;
+    }
+    .model-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .model-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+      background: var(--bg);
+    }
+    .model-card h3 { color: var(--text); font-size: 1.1rem; margin-bottom: 0.3rem; }
+    .model-card span { font-size: 0.9rem; color: var(--muted); }
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent-dark); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Claude</h1>
+    <p>A family of large language models built by Anthropic to be helpful, honest, and harmless AI assistants.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What is Claude?</h2>
+      <p>Claude is an AI assistant created by Anthropic. It can understand and generate natural language, helping people with writing, analysis, coding, research, summarization, brainstorming, and everyday questions.</p>
+      <p>Claude is designed with a strong emphasis on safety and reliability, guided by Anthropic's research on building AI systems that are steerable, interpretable, and aligned with human intentions.</p>
+    </section>
+
+    <section>
+      <h2>What Can Claude Do?</h2>
+      <ul>
+        <li>Write and edit text — essays, emails, documentation, and creative work.</li>
+        <li>Read, explain, debug, and generate code across many programming languages.</li>
+        <li>Analyze and summarize long documents, reports, and data.</li>
+        <li>Answer questions and explain complex topics in plain language.</li>
+        <li>Assist with brainstorming, planning, and structured problem-solving.</li>
+        <li>Process large amounts of context for in-depth, document-grounded tasks.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>The Claude Model Family</h2>
+      <p>Claude comes in several models that balance capability, speed, and cost for different needs.</p>
+      <div class="model-grid">
+        <div class="model-card">
+          <h3>Claude Opus</h3>
+          <span>The most capable model, built for complex reasoning and demanding tasks.</span>
+        </div>
+        <div class="model-card">
+          <h3>Claude Sonnet</h3>
+          <span>A balanced model offering strong performance with greater speed and efficiency.</span>
+        </div>
+        <div class="model-card">
+          <h3>Claude Haiku</h3>
+          <span>The fastest, most lightweight model for quick, responsive tasks.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Anthropic's Approach to Safety</h2>
+      <p>Anthropic is an AI safety and research company. Claude is trained using a method called Constitutional AI, which uses a set of guiding principles to help the model produce responses that are helpful while avoiding harmful outputs.</p>
+      <p>The goal is to make AI systems that people can trust and rely on, even as their capabilities grow.</p>
+    </section>
+
+    <section>
+      <h2>Where to Use Claude</h2>
+      <ul>
+        <li>Through the Claude web app and mobile apps for everyday conversations.</li>
+        <li>Via the Anthropic API for building Claude into your own applications.</li>
+        <li>Inside developer tools like Claude Code for software engineering tasks.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>This is an informational page about Claude, an AI assistant by Anthropic. Learn more at <a href="https://www.anthropic.com">anthropic.com</a>.</p>
+  </footer>
+</body>
+</html>
